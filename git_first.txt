@@ -2,3 +2,4 @@
 基本的なワークフローを学んでいくよ
 git add commit
 git rm
+git status
